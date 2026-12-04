@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoppiy Shopiy · Handmade crochet in Dhaka</title>
+<meta name="description" content="Handmade crochet bags, pouches, hair accessories and more. Delivery all over Dhaka. Order through Instagram.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hoppiy Shopiy">
+<meta property="og:title" content="Hoppiy Shopiy · Handmade crochet in Dhaka">
+<meta property="og:description" content="Handmade crochet bags, pouches, hair accessories and more. Delivery all over Dhaka.">
+<meta property="og:image" content="https://hoppiy-shopiy-43ww.netlify.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://hoppiy-shopiy-43ww.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hoppiy-shopiy-43ww.netlify.app/og.jpg">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --denim:#C2487A; --denim-d:#9C3361; --sky:#F9D3E1; --sky-l:#FFEEF4; --cream:#FFF8FA;
+  --pink:#F4A9C4; --pink-d:#B03A6C; --ink:#4A1F33; --card:#FFE3ED; --line:#F2B6CD;
+  --display:'Fredoka','Nunito',sans-serif; --hand:'Caveat',cursive; --body:'Nunito',sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.55;
+  background-image:radial-gradient(var(--sky) 1.4px,transparent 1.5px);background-size:24px 24px}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--denim-d);outline-offset:2px}
+
+/* ---------- header ---------- */
+.top{position:sticky;top:0;z-index:30;background:rgba(255,248,250,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--sky);display:flex;align-items:center;justify-content:space-between;padding:6px 4vw;min-height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+.brand span{font-family:var(--display);font-weight:700;font-size:1.2rem;color:var(--denim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand{flex:1;min-width:0}
+@media(max-width:400px){.brand span{font-size:1rem}.brand img{width:38px;height:38px}.ib{width:40px}}
+.icons{display:flex;align-items:center}
+.ib{position:relative;width:44px;height:44px;border:0;background:none;border-radius:50%;display:grid;place-items:center;color:var(--denim)}
+.ib:hover{background:var(--sky)}
+.ib svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;top:1px;right:-1px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:var(--denim-d);color:#fff;
+  font:800 .75rem/20px var(--body);text-align:center}
+.badge.bump{animation:bump .35s}
+@keyframes bump{50%{transform:scale(1.4)}}
+#menu{position:absolute;right:3vw;top:calc(100% + 6px);background:#fff;border:2px solid var(--line);border-radius:16px;padding:6px;min-width:210px;
+  box-shadow:0 14px 30px rgba(74,31,51,.18)}
+#menu a,#menu button{display:block;width:100%;text-align:left;border:0;background:none;padding:11px 14px;border-radius:10px;font-weight:700;text-decoration:none}
+#menu a:hover,#menu button:hover{background:var(--sky-l);color:var(--denim-d)}
+
+/* ---------- welcome / hero ---------- */
+.hero{text-align:center;padding:34px 5vw 14px;max-width:680px;margin:auto}
+.hero .logo{width:118px;height:118px;border-radius:50%;margin:0 auto 12px;object-fit:cover;border:4px solid #fff;box-shadow:0 8px 22px rgba(194,72,122,.30)}
+.hand{font-family:var(--hand);font-size:2rem;color:var(--pink-d);line-height:1}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.3rem,9vw,3.6rem);line-height:1.05;color:var(--denim);margin:4px 0 12px}
+.hero p{margin:0 auto 20px;max-width:44ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:1rem;border:0;border-radius:99px;padding:13px 28px;
+  background:var(--denim);color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(194,72,122,.25);transition:transform .15s,background .15s}
+.btn:hover{background:var(--denim-d);transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--denim-d);border:2px solid var(--denim);box-shadow:none}
+.btn.ghost:hover{background:var(--sky)}
+.btn.wide{width:100%}
+.btn[disabled]{opacity:.6;pointer-events:none}
+.perks{list-style:none;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:900px;margin:18px auto 0;padding:0 5vw}
+.perks li{background:#fff;border:2px solid var(--line);border-radius:99px;padding:6px 14px;font-weight:700;font-size:.88rem}
+
+/* ---------- shop ---------- */
+#shop{max-width:1180px;margin:0 auto;padding:6px 4vw}
+.title{display:flex;align-items:center;gap:16px;margin:30px 0 16px;font-family:var(--display);font-weight:600;text-transform:uppercase;
+  letter-spacing:.12em;font-size:clamp(1.1rem,4.6vw,1.6rem);text-align:center;color:var(--ink)}
+.title::before,.title::after{content:"";flex:1;height:2px;background:var(--denim)}
+.searchbar{position:relative;max-width:520px;margin:0 auto 14px}
+.searchbar svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--denim);fill:none;stroke-width:2;stroke-linecap:round}
+.searchbar input{width:100%;font:inherit;padding:12px 44px 12px 44px;border:2px solid var(--line);border-radius:99px;background:#fff;color:var(--ink)}
+.searchbar input:focus{border-color:var(--denim);outline:0}
+.searchbar button{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;border-radius:50%;background:var(--sky);font-size:1.2rem;line-height:1}
+.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 20px}
+.chip{font:700 .88rem var(--body);padding:7px 16px;border-radius:99px;border:2px solid var(--denim);background:#fff;color:var(--denim-d)}
+.chip[aria-pressed=true]{background:var(--denim);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:20px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr);gap:24px}}
+.card{background:var(--card);border-radius:18px;padding:8px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(194,72,122,.18)}
+.pic{display:block;width:100%;padding:0;border:0;background:var(--sky-l);border-radius:12px;overflow:hidden;aspect-ratio:5/6}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.cb{padding:10px 4px 4px;display:flex;flex-direction:column;flex:1;gap:8px}
+.nm{border:0;background:none;padding:0;text-align:left;font-weight:800;font-size:.98rem;line-height:1.3;color:var(--ink);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.pr{font-family:var(--display);font-weight:600;font-size:1.2rem;color:var(--denim-d)}
+.pr small{font:700 .72rem var(--body);color:var(--ink);opacity:.75}
+.add{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:10px;padding:12px 8px;
+  background:var(--denim-d);color:#fff;font-weight:800;font-size:.9rem;transition:background .15s}
+.add:hover{background:#7E2750}
+.add svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.none{text-align:center;padding:30px 0;font-weight:700}
+
+/* ---------- how it works ---------- */
+.how{max-width:900px;margin:50px auto 0;padding:0 5vw}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none;padding:0;margin-top:10px}
+.steps li{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px;font-weight:600}
+.steps b{display:block;font-family:var(--display);color:var(--denim);font-size:1.1rem}
+footer{text-align:center;padding:30px 5vw 40px;background:linear-gradient(160deg,#D4578B,#B03A6C);color:#fff;margin-top:60px}
+footer .hand{color:#fff;font-size:1.8rem}
+footer a{color:#FFE3EE}
+
+/* ---------- order popup (same steps as before) ---------- */
+.btn.pink{background:var(--pink);color:var(--ink)}
+.btn.pink:hover{background:var(--pink-d);color:#fff}
+#modal{position:fixed;inset:0;z-index:80;background:rgba(74,31,51,.55);display:none;align-items:center;justify-content:center;padding:14px;overflow:auto}
+#modal.open{display:flex}
+.sheet{background:var(--cream);border-radius:22px;max-width:480px;width:100%;max-height:94vh;overflow:auto;padding:22px;position:relative;border:3px solid var(--line)}
+.x{position:absolute;top:10px;right:12px;border:0;background:var(--sky);width:34px;height:34px;border-radius:50%;font-size:1.2rem;line-height:1}
+.sheet h4{font-family:var(--display);font-size:1.5rem;color:var(--denim);padding-right:34px}
+.mini{display:flex;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:8px;margin:12px 0}
+.mini img{width:64px;height:64px;border-radius:8px;object-fit:cover;flex:none}
+.mini .d{font-size:.82rem;opacity:.8;line-height:1.35;margin-top:2px}
+label{display:block;font-weight:800;font-size:.9rem;margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;padding:10px 12px;border:2px solid var(--sky);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,textarea:focus{border-color:var(--denim);outline:0}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{border:2px solid var(--sky);background:#fff;border-radius:12px;padding:10px;text-align:center;font-weight:700;font-size:.9rem}
+.opt[aria-pressed=true]{border-color:var(--denim);background:var(--sky-l)}
+.note{font-size:.85rem;opacity:.85;margin-top:10px}
+.sheet .btn{width:100%;margin-top:14px}
+.steps2{background:var(--sky-l);border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0;font-size:.95rem}
+.steps2 ol{padding-left:20px}
+.sum{background:#fff;border-radius:12px;padding:12px;font-size:.9rem;white-space:pre-wrap;border:2px solid var(--sky)}
+.bigimg{background:var(--sky-l);border-radius:18px 18px 0 0;overflow:hidden;margin:-22px -22px 0}
+.bigimg img{width:100%;max-height:70vh;object-fit:contain;display:block;margin:auto}
+.pvbody{padding-top:14px}
+.pvbody h4{margin:4px 0 6px}
+.pvdesc{font-size:.95rem;margin:8px 0}
+.sizes{display:flex;flex-wrap:wrap;gap:8px}
+.size{min-width:50px;border:2px solid var(--sky);background:#fff;border-radius:10px;padding:9px 12px;font-weight:800}
+.size[aria-pressed=true]{border-color:var(--denim);background:var(--denim);color:#fff}
+.err{color:#8A1F3E;font-weight:700;font-size:.88rem;margin-top:8px;display:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--denim-d);color:#fff;padding:11px 20px;border-radius:99px;
+  z-index:200;font-weight:700;max-width:calc(100% - 24px);text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.about{max-width:760px;margin:50px auto 0;padding:24px 5vw;text-align:center;background:#fff;border:2px solid var(--line);border-radius:22px}
+.about h3{font-family:var(--display);font-size:1.8rem;color:var(--denim);margin-bottom:8px}
+@media(max-width:400px){.brand span{font-size:1rem}.brand img{width:38px;height:38px}.ib{width:40px}}
+img.logo{opacity:0;transition:opacity .35s}
+img.logo.ready{opacity:1}
+
+/* ---------- reviews ---------- */
+.reviews{max-width:1000px;margin:50px auto 0;padding:0 5vw}
+.rgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:14px}
+.rev{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 6px 16px rgba(194,72,122,.10)}
+.stars{color:var(--denim);letter-spacing:2px;font-size:1.1rem}
+.rev p{margin:8px 0;font-weight:600}
+.rev small{opacity:.75;font-weight:700}
+.rev-empty{text-align:center;background:#fff;border:2px dashed var(--line);border-radius:18px;padding:22px;font-weight:700}
+.reviews .btn{margin-top:14px}
+.ads{max-width:1000px;margin:26px auto 0;padding:0 4vw}
+.track{aspect-ratio:16/9;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:22px;border:3px solid #fff;
+  box-shadow:0 10px 26px rgba(194,72,122,.22);background:var(--sky-l);scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;scroll-snap-stop:always;user-select:none;-webkit-user-drag:none}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:10px}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--line);transition:width .3s,background .3s}
+.dots i.on{background:var(--denim);width:22px;border-radius:99px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top"><img class="logo" alt=""><span>Hoppiy Shopiy</span></a>
+  <div class="icons">
+    <button class="ib" id="btnSearch" aria-label="Search products">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+    </button>
+    <button class="ib" id="btnMenu" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav id="menu" hidden aria-label="Menu">
+    <a href="#shop">Shop</a>
+    <a href="#about">How to order</a>
+    <a href="https://www.instagram.com/hoppiy.shopiy_" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="logo" alt="Hoppiy Shopiy logo">
+    <div class="hand">welcome to</div>
+    <h1>Hoppiy Shopiy</h1>
+    <p>Every piece here is crocheted by hand, stitch by stitch. Take your time, find something cute, and make it yours.</p>
+    <a class="btn" href="#shop">Shop now</a>
+  </section>
+  <ul class="perks">
+    <li>Delivery all over Dhaka, Bangladesh</li>
+    <li>Each order takes 7 to 10 days to make</li>
+    <li>Want a different colour? Ask for a custom piece</li>
+  </ul>
+
+  <section class="ads" id="ads" aria-label="Featured photos" hidden>
+    <div class="track" id="track"></div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section id="shop" aria-label="Shop">
+    <h2 class="title"><span>Our Collection</span></h2>
+    <div class="searchbar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+      <input id="q" type="search" placeholder="Search bags, hair clips, dolls..." aria-label="Search products" autocomplete="off">
+      <button type="button" id="qx" aria-label="Clear search" hidden>×</button>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+    <div class="grid" id="grid"></div>
+    <p class="none" id="none" hidden>No products found. Try another word.</p>
+  </section>
+
+  <section class="reviews" id="reviews" aria-label="Customer reviews">
+    <h2 class="title"><span>Customer reviews</span></h2>
+    <div class="rgrid" id="rgrid"></div>
+    <div id="rempty" class="rev-empty">Ordered from us? Tell others how it went.<br>
+      <a class="btn ghost" href="https://www.instagram.com/hoppiy.shopiy_" target="_blank" rel="noopener">Share your review on Instagram</a></div>
+  </section>
+
+  <section class="about" id="about">
+    <h3>How to order</h3>
+    <p>Tap <b>Order</b> on a product and fill in your name, number and address. Choose the colour from the photo or ask for a custom one. Your order message is copied for you, then Instagram opens. Paste the message in my chat and press send. I'll reply to confirm.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="hand">crochet makes everything prettier</div>
+  <p>Hoppiy Shopiy · Dhaka, Bangladesh · <a href="https://www.instagram.com/hoppiy.shopiy_" target="_blank" rel="noopener">@hoppiy.shopiy_</a></p>
+</footer>
+
+<div id="modal" role="dialog" aria-modal="true" aria-label="Order"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const IG_USER = 'hoppiy.shopiy_';
+const IG_CHAT = 'https://ig.me/m/' + IG_USER;
+let products = [], cat = 'All', q = '', cur = null, form = {}, msg = '';
+
+const $ = s => document.querySelector(s);
+const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL'];
+const isCloth = () => cur && String(cur.category || '').toLowerCase() === 'clothing';
+const taka = n => '৳' + Number(n).toLocaleString('en-US');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function setLogo(src) {
+  lsSet('hs_logo', src); // remember only the current logo; the old one is forgotten
+  document.querySelectorAll('img.logo').forEach(i => {
+    i.onload = i.onerror = () => i.classList.add('ready');
+    if (i.getAttribute('src') === src && i.complete && i.naturalWidth) i.classList.add('ready');
+    else i.src = src;
+  });
+  const ic = document.querySelector('link[rel=icon]'); if (ic) ic.href = src;
+}
+
+async function load() {
+  // The logo stays hidden until we know the current one, so an old picture never flashes.
+  let logo = null;
+  try {
+    const d = await (await fetch('/api/products', { cache: 'no-store' })).json();
+    if (d.products) products = d.products;
+    logo = d.logo || null;
+    renderAds(d.slides || []);
+  } catch (e) {}
+  setLogo(logo || 'logo.jpg');
+  if (!products.length) {
+    try { products = await (await fetch('products.json?v=' + Date.now(), { cache: 'no-store' })).json(); }
+    catch (e) { $('#grid').innerHTML = '<p class="none">Could not load products. Please refresh.</p>'; return; }
+  }
+  render();
+}
+
+function render() {
+  const cats = ['All', ...new Set(products.map(p => p.category).filter(Boolean))];
+  $('#filters').innerHTML = cats.map(c => `<button class="chip" aria-pressed="${c === cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = products.filter(p => (cat === 'All' || p.category === cat) &&
+    words.every(w => [p.name, p.category, p.desc, p.colours].join(' ').toLowerCase().includes(w)));
+  $('#grid').innerHTML = list.map(p => `
+    <article class="card">
+      <button class="pic" data-id="${esc(p.id)}" aria-label="Order ${esc(p.name)}"><img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy"></button>
+      <div class="cb">
+        <button class="nm" data-id="${esc(p.id)}">${esc(p.name)}</button>
+        <div class="pr">${taka(p.price)} ${p.unit ? `<small>${esc(p.unit)}</small>` : ''}</div>
+        <button class="add" data-id="${esc(p.id)}"><span>Order</span></button>
+      </div>
+    </article>`).join('');
+  $('#none').hidden = list.length > 0 || !products.length;
+  $('#qx').hidden = !q;
+}
+$('#filters').onclick = e => { const b = e.target.closest('.chip'); if (b) { cat = b.dataset.c; render(); } };
+$('#grid').onclick = e => {
+  const o = e.target.closest('.add'); if (o) return openOrder(o.dataset.id);
+  const v = e.target.closest('[data-id]'); if (v) openPreview(v.dataset.id);
+};
+$('#q').oninput = e => { q = e.target.value.trim(); render(); };
+$('#qx').onclick = () => { $('#q').value = ''; q = ''; render(); $('#q').focus(); };
+$('#btnSearch').onclick = () => { closeMenu(); $('#shop').scrollIntoView(); setTimeout(() => $('#q').focus(), 350); };
+
+function closeMenu() { $('#menu').hidden = true; $('#btnMenu').setAttribute('aria-expanded', 'false'); }
+$('#btnMenu').onclick = e => { e.stopPropagation(); const open = $('#menu').hidden; $('#menu').hidden = !open; $('#btnMenu').setAttribute('aria-expanded', open); };
+$('#menu').onclick = e => { if (e.target.closest('a')) closeMenu(); };
+document.addEventListener('click', e => { if (!e.target.closest('#menu')) closeMenu(); });
+
+/* ---------- order popup: same steps as before ---------- */
+function openPreview(id) {
+  cur = products.find(p => p.id === id);
+  if (!cur) return;
+  $('#sheet').innerHTML = `<button class="x" aria-label="Close" onclick="closeModal()">×</button>
+    <div class="bigimg"><img src="${esc(cur.image)}" alt="${esc(cur.name)}"></div>
+    <div class="pvbody">
+      <div class="cat">${esc(cur.category || '')}</div>
+      <h4>${esc(cur.name)}</h4>
+      <div class="pr">${taka(cur.price)} ${cur.unit ? `<small>${esc(cur.unit)}</small>` : ''}</div>
+      ${cur.desc ? `<p class="pvdesc">${esc(cur.desc)}</p>` : ''}
+      ${cur.colours ? `<div class="note">Colours: ${esc(cur.colours)}</div>` : ''}
+      <button class="btn wide" onclick="openOrder('${esc(cur.id)}')">Order this</button>
+    </div>`;
+  $('#modal').classList.add('open');
+  document.body.classList.add('lock');
+}
+function openOrder(id) {
+  cur = products.find(p => p.id === id);
+  if (!cur) return;
+  form = { qty: 1, custom: false, name: form.name, phone: form.phone, addr: form.addr };
+  stepForm();
+  $('#modal').classList.add('open');
+  document.body.classList.add('lock');
+}
+function closeModal() { $('#modal').classList.remove('open'); document.body.classList.remove('lock'); }
+$('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeMenu(); } });
+
+function head() {
+  return `<button class="x" aria-label="Close" onclick="closeModal()">×</button>
+  <div class="mini"><img src="${esc(cur.image)}" alt=""><div><b>${esc(cur.name)}</b><br>${taka(cur.price)} ${esc(cur.unit || '')}${cur.desc ? `<div class="d">${esc(cur.desc)}</div>` : ''}</div></div>`;
+}
+
+function stepForm() {
+  $('#sheet').innerHTML = `<h4>Your order details</h4>${head()}
+  <label for="f-name">Your name</label><input id="f-name" autocomplete="name" value="${esc(form.name)}">
+  <label for="f-phone">Phone number</label><input id="f-phone" type="tel" autocomplete="tel" value="${esc(form.phone)}">
+  <label for="f-addr">Delivery address (Dhaka)</label><textarea id="f-addr" rows="3" autocomplete="street-address">${esc(form.addr)}</textarea>
+  <label for="f-qty">Quantity</label><input id="f-qty" type="number" min="1" max="50" value="${form.qty}">
+  ${isCloth() ? `<label>Give size</label>
+  <div class="sizes" id="sizes">${SIZES.map(s => `<button type="button" class="size" data-s="${s}" aria-pressed="${form.size === s}">${s}</button>`).join('')}</div>
+  <div class="note">Not sure? Message us on Instagram with your measurements.</div>` : ''}
+  <label>Colour</label>
+  <div class="opts">
+    <button type="button" class="opt" id="o-same" aria-pressed="${!form.custom}">Same as the photo</button>
+    <button type="button" class="opt" id="o-cust" aria-pressed="${form.custom}">Customized</button>
+  </div>
+  <div id="custbox" style="display:${form.custom ? 'block' : 'none'}">
+    <label for="f-cust">Tell me the colour or change you want</label>
+    <textarea id="f-cust" rows="2" placeholder="Example: baby blue with white flowers">${esc(form.cust)}</textarea>
+    ${cur.colours ? `<div class="note">Colours available: ${esc(cur.colours)}</div>` : ''}
+  </div>
+  <div class="err" id="err">Please fill in your name, phone number and address.</div>
+  <div class="note">Made to order. Takes 7 to 10 days. Delivery all over Dhaka.</div>
+  <button class="btn" id="go">Order</button>`;
+  document.querySelectorAll('#sizes .size').forEach(b => b.onclick = () => {
+    form.size = b.dataset.s;
+    document.querySelectorAll('#sizes .size').forEach(x => x.setAttribute('aria-pressed', x === b));
+  });
+  $('#o-same').onclick = () => { form.custom = false; setOpts(); };
+  $('#o-cust').onclick = () => { form.custom = true; setOpts(); $('#f-cust').focus(); };
+  $('#go').onclick = submit;
+}
+function setOpts() {
+  $('#o-same').setAttribute('aria-pressed', !form.custom);
+  $('#o-cust').setAttribute('aria-pressed', form.custom);
+  $('#custbox').style.display = form.custom ? 'block' : 'none';
+}
+function submit() {
+  form.name = $('#f-name').value.trim(); form.phone = $('#f-phone').value.trim(); form.addr = $('#f-addr').value.trim();
+  form.qty = Math.max(1, parseInt($('#f-qty').value) || 1); form.cust = ($('#f-cust').value || '').trim();
+  if (!form.name || !form.phone || !form.addr) { $('#err').style.display = 'block'; $('#err').textContent = 'Please fill in your name, phone number and address.'; return; }
+  if (isCloth() && !form.size) { $('#err').style.display = 'block'; $('#err').textContent = 'Please choose your size.'; return; }
+  const total = cur.price * form.qty;
+  const colour = form.custom ? 'Customized' + (form.cust ? ': ' + form.cust : '') : 'Same as the photo';
+  msg = `Hello Hoppiy Shopiy! 🧶
+I want to order:
+
+Product: ${cur.name}
+Price: ${taka(cur.price)} ${cur.unit || ''}
+Quantity: ${form.qty}
+${isCloth() ? `Size: ${form.size}\n` : ''}Total: ${taka(total)}
+Colour: ${colour}
+
+Name: ${form.name}
+Phone: ${form.phone}
+Address: ${form.addr}
+
+I confirm my order.`;
+  stepConfirm();
+}
+
+function stepConfirm() {
+  $('#sheet').innerHTML = `<h4>Almost done</h4>${head()}
+  <div class="sum">${esc(msg)}</div>
+  <div class="steps2"><b>What to do next</b><ol>
+    <li>Tap <b>Confirm on Instagram</b>. Your order message is copied automatically.</li>
+    <li>Instagram opens my chat. <b>Paste the message and press send.</b></li>
+    <li>I'll reply to confirm your order.</li></ol></div>
+  <button class="btn pink" id="ig">Confirm on Instagram</button>
+  <button class="btn ghost" id="copy">Copy again</button>
+  <button class="btn ghost" id="back">Edit details</button>
+  <div class="note">If Instagram opens without the message, tap Copy again, then paste it in the chat.</div>`;
+  $('#ig').onclick = async () => { await copyMsg(); window.open(IG_CHAT, '_blank'); };
+  $('#copy').onclick = copyMsg;
+  $('#back').onclick = stepForm;
+}
+
+async function copyMsg() {
+  let ok = false;
+  try { await navigator.clipboard.writeText(msg); ok = true; } catch (e) {
+    const t = document.createElement('textarea'); t.value = msg; t.style.position = 'fixed'; t.style.opacity = 0;
+    document.body.appendChild(t); t.select(); try { ok = document.execCommand('copy'); } catch (e2) {} t.remove();
+  }
+  toast(ok ? 'Copied! Now paste it in the Instagram chat and press send' : 'Could not copy. Please select the message above and copy it');
+}
+function toast(t) { const el = $('#toast'); el.textContent = t; el.hidden = false; clearTimeout(el._t); el._t = setTimeout(() => el.hidden = true, 4500); }
+
+
+/* ---------- reviews: add real reviews here (copy the format, keep the commas) ---------- */
+const REVIEWS = [
+  // { name: "Rina", stars: 5, text: "Lovely quality and fast reply on Instagram!", date: "December 2026" },
+];
+function renderReviews() {
+  if (!REVIEWS.length) return;
+  $('#rgrid').innerHTML = REVIEWS.map(r => `<div class="rev"><div class="stars">${'★'.repeat(r.stars || 5)}${'☆'.repeat(5 - (r.stars || 5))}</div>
+    <p>“${esc(r.text)}”</p><small>${esc(r.name)}${r.date ? ' · ' + esc(r.date) : ''}</small></div>`).join('');
+  $('#rempty').hidden = true;
+}
+renderReviews();
+
+/* ---------- 16:9 slideshow: auto every ~3s, swipe to move, unlimited photos ---------- */
+let slideTimer = null, slideIdx = 0, pausedUntil = 0;
+function renderAds(list) {
+  const sec = $('#ads'); if (!list.length) { sec.hidden = true; return; }
+  sec.hidden = false;
+  $('#track').innerHTML = list.map((s, i) => `<img src="${esc(s.url)}" alt="Hoppiy Shopiy photo ${i + 1}" loading="${i < 2 ? 'eager' : 'lazy'}">`).join('');
+  $('#dots').innerHTML = list.map(() => '<i></i>').join('');
+  slideIdx = 0; markDot(); startAds();
+}
+function markDot() { [...$('#dots').children].forEach((d, i) => d.classList.toggle('on', i === slideIdx)); }
+function startAds() {
+  clearInterval(slideTimer);
+  const t = $('#track'); if (t.children.length < 2) return;
+  slideTimer = setInterval(() => {
+    if (Date.now() < pausedUntil || document.hidden) return;
+    const n = t.children.length;
+    slideIdx = (slideIdx + 1) % n;
+    if (slideIdx === 0) t.scrollTo({ left: 0, behavior: 'auto' });   // loop back to the first photo
+    else t.scrollTo({ left: slideIdx * t.clientWidth, behavior: 'smooth' });
+    markDot();
+  }, 3000);
+}
+const track = $('#track');
+['pointerdown', 'touchstart', 'wheel'].forEach(ev => track.addEventListener(ev, () => { pausedUntil = Date.now() + 6000; }, { passive: true }));
+track.addEventListener('scroll', () => {
+  if (!track.clientWidth) return;
+  slideIdx = Math.round(track.scrollLeft / track.clientWidth); markDot();
+}, { passive: true });
+
+load();
+</script>
+</body>
+</html>
